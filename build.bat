@@ -23,7 +23,7 @@ echo [OK] Python found.
 REM ── Install / upgrade dependencies ──────────────────────────
 echo.
 echo [1/3] Installing required libraries...
-C:\Users\rsilva\AppData\Local\Programs\Python\Python314\python.exe -m pip install --quiet --upgrade reportlab Pillow pypdf pyinstaller
+python -m pip install --quiet --upgrade reportlab Pillow pypdf pyinstaller
 if errorlevel 1 (
     echo [ERROR] pip install failed. Check your internet connection.
     pause
